@@ -1,0 +1,16 @@
+# Diretórios de build
+/target/
+
+# Arquivos de log
+*.log
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+*~
